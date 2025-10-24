@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Quizz Game</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <!-- Background full-screen -->
+  <canvas id="bg-canvas"></canvas>
+
+  <!-- Landing page -->
+  <div class="landing" id="landing">
+    <h1>Welcome to Quiz</h1>
+    <p>Uji Pengetahuanmu Dengan Pengalaman Futuristik</p>
+
+    <!-- Subject selection -->
+    <div class="subject-selection" id="subject-selection">
+      <h2>Pilih Mata Pelajaran</h2>
+      <div id="subject-buttons">
+        <button data-subject="geografi">Geografi</button>
+        <button data-subject="matematika">Matematika</button>
+        <button data-subject="sejarah">Sejarah</button>
+        <button data-subject="ipa">IPA</button>
+        <button data-subject="ips">IPS</button>
+        <button data-subject="pkn">PKN</button>
+        <button data-subject="pai">Pendidikan Agama Islam</button>
+        <button data-subject="bindo">Bahasa Indonesia</button>
+        <button data-subject="bing">Bahasa Inggris</button>
+        <button data-subject="bhs_jawa">Bahasa Jawa</button>
+        <button data-subject="pjok">PJOK</button>
+      </div>
+    </div>
+
+    <!-- Start button -->
+    <button id="start-btn" style="display: none;">Start Quiz</button>
+  </div>
+
+  <!-- Quiz section -->
+  <div class="quiz-container hidden" id="quiz">
+    <h1>Trivia Quiz HD</h1>
+    <div id="question-container" class="animated">
+      <p id="question">Pertanyaan muncul di sini</p>
+      <div id="answer-buttons" class="btn-container"></div>
+    </div>
+    <div id="controls">
+      <div id="timer-bar">
+        <div id="timer-fill"></div>
+      </div>
+      <p>Skor: <span id="score">0</span></p>
+    </div>
+    <button id="next-btn" onclick="nextQuestion()">Next</button>
+    <button id="restart-btn" onclick="restartQuiz()">Restart</button>
+  </div>
+
+  <!-- Scoreboard -->
+  <div class="scoreboard hidden" id="scoreboard">
+    <h1>Your Score</h1>
+    <p id="final-score"></p>
+    <button onclick="restartQuiz()">Try Again</button>
+  </div>
+
+  <script src="script.js"></script>
+  <script src="particles.js"></script>
+</body>
+</html>
